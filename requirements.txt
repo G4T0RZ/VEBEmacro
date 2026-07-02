@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+discord.py
+httpx
+python-dotenv
+SQLAlchemy
+psycopg[binary]
+pydantic-settings
